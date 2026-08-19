@@ -1,0 +1,23 @@
+# Osnova Lexicon
+
+> A working vocabulary for compositional design — graphic design, typography, interfaces. Maintained by Sergei Gurov. Terms enter the corpus only from actual use in practice.
+
+The corpus has two sets, divided by who owns the meaning of a term: the author or the field.
+
+## Sets
+
+- [Глоссарий рабочего языка / Working-language glossary](ru/glossary/): terms the author introduced or redefined under his own meaning.
+- [Словарь дизайна / Design dictionary](ru/dictionary/): craft terms owned by the field.
+
+## Card structure
+
+Each card: definition → author's emphasis → «Как у других» (named sources with page-level references) → links to neighbouring terms.
+
+## Attribution
+
+Source claims are included only when confirmed by the source text with an exact address (chapter, page). Retelling does not count as attribution. Non-confirmation is stated explicitly.
+
+## Notes
+
+- Language: Russian. English version in preparation.
+- Files are Markdown, one term per file, filenames transliterated to Latin for stable addressing.
